@@ -1,0 +1,20 @@
+<div class="grafo-container">
+  <header class="grafo-header">
+    <h1 class="grafo-titulo">Grafo - Relações do Hemograma</h1>
+    <div class="grafo-legenda">
+      <span class="legenda-item"><span class="bolinha eritrograma"></span> Eritrograma</span>
+      <span class="legenda-item"><span class="bolinha leucograma"></span> Leucograma</span>
+      <span class="legenda-item"><span class="bolinha plaquetograma"></span> Plaquetograma</span>
+      <span class="legenda-item"><span class="bolinha alteracao"></span> Alterações</span>
+    </div>
+  </header>
+
+  <div class="grafo-canvas-wrapper">
+    <div
+      echarts
+      [options]="chartOption"
+      (chartClick)="onNodeClick($event)"
+      class="grafo-chart"
+    ></div>
+  </div>
+</div>
