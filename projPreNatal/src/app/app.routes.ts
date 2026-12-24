@@ -26,8 +26,8 @@ export const routes: Routes = [
                 loadComponent:()=>import("./features/home/home-pre-natal/home-pre-natal").then(m=>m.HomePreNatal)
             },
             {
-            path:"homeHemograma",
-            loadComponent:()=> import('./features/home/home-hemograma-pre-natal/home-hemograma-pre-natal').then(m=>m.HomeHemogramaPreNatal)  
+                path:"homeHemograma",
+                loadComponent:()=> import('./features/home/home-hemograma-pre-natal/home-hemograma-pre-natal').then(m=>m.HomeHemogramaPreNatal)  
             },
             {
                 path:"analiseEritrograma",
@@ -40,6 +40,10 @@ export const routes: Routes = [
             {
                 path:"analisePlaquetaria",
                 loadComponent: ()=> import('./features/analiseInd/analise-individual-plaquetaria-pre-natal/analise-individual-plaquetaria').then(m=>m.AnaliseIndividualPlaquetaria)
+            },
+            {
+                path:"grafoHemograma",
+                loadComponent: ()=> import('./features/grafo-pre-natal/grafo-pre-natal').then(m=>m.GrafoPreNatal)
             }
         ]
     }

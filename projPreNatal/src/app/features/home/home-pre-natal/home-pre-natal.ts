@@ -1,5 +1,4 @@
 import { Component, OnInit, signal } from '@angular/core';
-import { MainLayoutPreNatal } from '../../../shared/components/main-layout-pre-natal/main-layout-pre-natal';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatSelectModule } from '@angular/material/select';
 import { ButtonPreNatal } from '../../../shared/components/button-pre-natal/button-pre-natal';
@@ -7,7 +6,7 @@ import { FormArray, FormControl, ReactiveFormsModule } from '@angular/forms';
 import { UserSession } from '../../../core/services/user-session';
 import { dadosSession } from '../../../core/services/user-session.model';
 @Component({
-  imports: [MainLayoutPreNatal, MatFormFieldModule, MatSelectModule, ButtonPreNatal,ReactiveFormsModule,],
+  imports: [ MatFormFieldModule, MatSelectModule, ButtonPreNatal,ReactiveFormsModule,],
   selector: 'app-home-pre-natal',
   styleUrl: './home-pre-natal.css',
   templateUrl: './home-pre-natal.html',
