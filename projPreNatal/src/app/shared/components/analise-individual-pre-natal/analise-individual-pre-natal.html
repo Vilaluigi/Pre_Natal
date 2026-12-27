@@ -7,7 +7,7 @@
         <span class="icone-voltar" [routerLink]="rotasVoltar()">&lt;</span>
       </button>
       <h1 class="titulo-hemograma">
-        {{dadosAnalise()[0].grupofamiliar}} - Segundo trimestre de gestação - Gestação Ana
+        {{dadosAnalise()[0].grupofamiliar}} - {{userSession.session.dadosTrimestre.numeroTrimestre}} trimestre de gestação - {{userSession.session.dadosTrimestre.nomePaciente}}
       </h1>
     </div>
   </header>

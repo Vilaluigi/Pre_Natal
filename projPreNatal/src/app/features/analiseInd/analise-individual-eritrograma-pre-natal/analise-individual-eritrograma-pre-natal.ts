@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { AnaliseIndividualPreNatal } from '../../../shared/components/analise-individual-pre-natal/analise-individual-pre-natal';
 import { HemogramaPacientes } from '../../mocks/hemograma.mock';
 @Component({
@@ -8,5 +8,5 @@ import { HemogramaPacientes } from '../../mocks/hemograma.mock';
   templateUrl: './analise-individual-eritrograma-pre-natal.html',
 })
 export class AnaliseIndividualEritrogramaPreNatal {
-  HemogramaPacientes = HemogramaPacientes[0].eritrograma
+  HemogramaPacientes = signal(HemogramaPacientes[0].eritrograma)
 }

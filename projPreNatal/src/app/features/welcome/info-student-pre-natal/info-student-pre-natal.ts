@@ -13,6 +13,5 @@ export class InfoStudentPreNatal {
 constructor( private userSession:UserSession){}
  iniciarSessao(){
   this.userSession.gerarSessao()
-  this.userSession.session
  }
 }
