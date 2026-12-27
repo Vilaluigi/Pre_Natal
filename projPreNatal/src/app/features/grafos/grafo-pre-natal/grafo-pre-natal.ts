@@ -5,6 +5,7 @@ import { GraphChart } from 'echarts/charts';
 import { TooltipComponent, TitleComponent } from 'echarts/components';
 import { CanvasRenderer } from 'echarts/renderers';
 import type { ECElementEvent, EChartsOption } from 'echarts';
+import { ButtonPreNatal } from '../../../shared/components/button-pre-natal/button-pre-natal';
 
 echarts.use([
   GraphChart,
@@ -33,7 +34,7 @@ interface GraphLink {
   directed?: boolean;
 }
 @Component({
-  imports: [NgxEchartsDirective],
+  imports: [NgxEchartsDirective, ButtonPreNatal],
   selector: 'app-grafo-pre-natal',
   styleUrl: './grafo-pre-natal.css',
   templateUrl: './grafo-pre-natal.html',

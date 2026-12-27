@@ -1,0 +1,18 @@
+<div class="grafo-container">
+  <header class="grafo-header">
+    <h1 class="grafo-titulo">Grafo - Relações do Eritrograma</h1>
+  </header>
+
+  <div class="grafo-canvas-wrapper">
+    <div
+      echarts
+      [options]="chartOption"
+      (chartClick)="onNodeClick($event)" 
+      class="grafo-chart"
+    ></div>
+
+   
+  </div>
+
+  <app-button-pre-natal [dadosButton]="{nomeButton:'Continuar',rotaButton:'/grafoEritrograma'}"/>
+</div>
