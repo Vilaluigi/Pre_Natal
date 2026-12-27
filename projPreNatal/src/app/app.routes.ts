@@ -43,7 +43,11 @@ export const routes: Routes = [
             },
             {
                 path:"grafoHemograma",
-                loadComponent: ()=> import('./features/grafo-pre-natal/grafo-pre-natal').then(m=>m.GrafoPreNatal)
+                loadComponent: ()=> import('./features/grafos/grafo-pre-natal/grafo-pre-natal').then(m=>m.GrafoPreNatal)
+            },
+            {
+                path:'grafoEritrograma',
+                loadComponent: ()=> import('./features/grafos/grafo-individual-eritrograma/grafo-individual-eritrograma').then(m=>m.GrafoIndividualEritrograma)
             }
         ]
     }

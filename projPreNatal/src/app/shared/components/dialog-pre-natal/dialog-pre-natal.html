@@ -1,3 +1,25 @@
+@if ( data.estrategias) {
+<div class="dialog-container">
+  
+  <!-- Cabeçalho da Dialog -->
+  <header class="dialog-header">
+    <div class="titulo-area">
+      <h2 class="dialog-titulo">Estratégias </h2>
+    </div>
+    <button class="btn-fechar" (click)="fecharDialog()" type="button" aria-label="Fechar">✕</button>
+  </header>
+
+  <!-- Conteúdo Informativo -->
+  <mat-dialog-content class="dialog-content">
+    @for(item of data.estrategias; track $index){
+      <section class="bloco-info">
+        <h3 class="subtitulo-info">{{item}}</h3>
+      </section>
+    }
+  </mat-dialog-content>
+
+</div>
+}@else{
 <div class="dialog-container">
   
   <!-- Cabeçalho da Dialog -->
@@ -6,7 +28,7 @@
       <!-- <button class="btn-voltar" (click)="fecharDialog()" type="button" aria-label="Voltar">
         <span class="icone-voltar">&lt;</span>
       </button> -->
-      <h2 class="dialog-titulo">{{data.dados.nomeCampos}} / ERITRÓCITOS</h2>
+      <h2 class="dialog-titulo">{{data.dados.nomeCampos}} </h2>
     </div>
     <button class="btn-fechar" (click)="fecharDialog()" type="button" aria-label="Fechar">✕</button>
   </header>
@@ -36,3 +58,4 @@
   </mat-dialog-actions> -->
 
 </div>
+}

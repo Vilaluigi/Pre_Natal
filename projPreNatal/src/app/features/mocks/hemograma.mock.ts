@@ -268,3 +268,20 @@ export const HemogramaPacientes = [
     }
 
 ]
+
+
+export const estrategiaGrafos=[
+    {
+        id:1,
+        serie:'eritrograma',
+        estrategias:['Administração profilática de elementos hematínicos','Suplementação de Ferro','Suplementação de Folato','Fortificação da dieta','Avaliar queixas','Suplementação de vitaminas (Vit. C e B12)']
+    },
+    {
+        id:2,
+        serie:'leucograma'
+    },
+    {
+        id:3,
+        serie:'plaquetograma'
+    }
+]

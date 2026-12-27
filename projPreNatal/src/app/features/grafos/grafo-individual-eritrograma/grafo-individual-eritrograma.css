@@ -75,3 +75,7 @@
   height: 100%;
   min-height: 520px;
 }
+app-button-pre-natal {
+  align-self: center;
+  margin-top: 16px;
+}
