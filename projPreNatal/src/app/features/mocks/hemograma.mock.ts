@@ -278,10 +278,12 @@ export const estrategiaGrafos=[
     },
     {
         id:2,
-        serie:'leucograma'
+        serie:'leucograma',
+        estrategias:[]
     },
     {
         id:3,
-        serie:'plaquetograma'
+        serie:'plaquetograma',
+        estrategias:[]
     }
 ]

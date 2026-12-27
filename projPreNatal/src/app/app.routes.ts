@@ -48,6 +48,10 @@ export const routes: Routes = [
             {
                 path:'grafoEritrograma',
                 loadComponent: ()=> import('./features/grafos/grafo-individual-eritrograma/grafo-individual-eritrograma').then(m=>m.GrafoIndividualEritrograma)
+            },
+            {
+                path:'grafoLeucograma',
+                loadComponent:()=>import('./features/grafos/grafo-individual-leucograma/grafo-individual-leucograma').then(m=>m.GrafoIndividualLeucograma)
             }
         ]
     }
