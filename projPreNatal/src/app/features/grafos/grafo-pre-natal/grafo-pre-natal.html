@@ -3,7 +3,9 @@
     <h1 class="grafo-titulo">Grafo - Relações do Hemograma</h1>
     <div class="grafo-legenda">
       @for (item of ['Eritrograma','Leucograma','Plaquetograma']; track $index) {
-      <span class="legenda-item"><span [class]="'bolinha '+ item.toLowerCase()"></span> {{item}}</span>
+        <span class="legenda-item">
+          <span [class]="'bolinha ' + item.toLowerCase()"></span> {{ item }}
+        </span>
       }
       <span class="legenda-item"><span class="bolinha alteracao"></span> Alterações</span>
     </div>
@@ -16,8 +18,6 @@
       (chartClick)="onNodeClick($event)" 
       class="grafo-chart"
     ></div>
-
-   
   </div>
 
   <app-button-pre-natal [dadosButton]="{nomeButton:'Continuar',rotaButton:'/grafoEritrograma'}"/>

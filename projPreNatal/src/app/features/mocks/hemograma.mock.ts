@@ -270,7 +270,7 @@ export const HemogramaPacientes = [
 ]
 
 
-export const estrategiaGrafos=[
+export const    estrategiaGrafos=[
     {
         id:1,
         serie:'eritrograma',
@@ -279,7 +279,7 @@ export const estrategiaGrafos=[
     {
         id:2,
         serie:'leucograma',
-        estrategias:[]
+        estrategias:['Controle das infecções parasitárias','Controle das infecções Virais e Bacterianas','Controle de manifestações alérgicas']
     },
     {
         id:3,
