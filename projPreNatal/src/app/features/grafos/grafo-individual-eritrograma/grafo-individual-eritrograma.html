@@ -1,6 +1,11 @@
 <div class="grafo-container">
   <header class="grafo-header">
-    <h1 class="grafo-titulo">Grafo - Relações do Eritrograma</h1>
+    <div class="titulo-com-voltar">
+      <button class="btn-voltar" type="button" aria-label="Voltar" [routerLink]="'/grafoHemograma'">
+        <span class="icone-voltar">&lt;</span>
+      </button>
+      <h1 class="grafo-titulo">Grafo - Relações do Eritrograma</h1>
+    </div>
   </header>
 
   <div class="grafo-canvas-wrapper">
@@ -10,8 +15,6 @@
       (chartClick)="onNodeClick($event)" 
       class="grafo-chart"
     ></div>
-
-   
   </div>
 
   <app-button-pre-natal [dadosButton]="{nomeButton:'Continuar',rotaButton:'/grafoLeucograma'}"/>

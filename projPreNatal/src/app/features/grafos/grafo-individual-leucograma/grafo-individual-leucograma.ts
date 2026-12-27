@@ -9,7 +9,7 @@ import { ButtonPreNatal } from '../../../shared/components/button-pre-natal/butt
 import { MatDialog } from '@angular/material/dialog';
 import { DialogPreNatal } from '../../../shared/components/dialog-pre-natal/dialog-pre-natal';
 import { estrategiaGrafos } from '../../mocks/hemograma.mock';
-
+import { RouterLink } from '@angular/router';
 echarts.use([
   GraphChart,
   TooltipComponent,
@@ -38,7 +38,7 @@ interface GraphLink {
 }
 
 @Component({
-  imports: [NgxEchartsDirective, ButtonPreNatal],
+  imports: [NgxEchartsDirective, ButtonPreNatal,RouterLink],
   selector: 'app-grafo-individual-leucograma',
   styleUrl: './grafo-individual-leucograma.css',
   templateUrl: './grafo-individual-leucograma.html',

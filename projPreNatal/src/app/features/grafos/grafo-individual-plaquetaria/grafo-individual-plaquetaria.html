@@ -1,0 +1,21 @@
+<div class="grafo-container">
+  <header class="grafo-header">
+    <div class="titulo-com-voltar">
+      <button class="btn-voltar" type="button" aria-label="Voltar" [routerLink]="'/grafoLeucograma'">
+        <span class="icone-voltar">&lt;</span>
+      </button>
+      <h1 class="grafo-titulo">Grafo - Relações da Série Plaquetária</h1>
+    </div>
+  </header>
+
+  <div class="grafo-canvas-wrapper">
+    <div
+      echarts
+      [options]="chartOption"
+      (chartClick)="onNodeClick($event)" 
+      class="grafo-chart"
+    ></div>
+  </div>
+
+  <app-button-pre-natal [dadosButton]="{nomeButton:'Continuar',rotaButton:'/'}"/>
+</div>

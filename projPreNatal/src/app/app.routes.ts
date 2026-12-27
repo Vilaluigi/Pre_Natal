@@ -52,6 +52,10 @@ export const routes: Routes = [
             {
                 path:'grafoLeucograma',
                 loadComponent:()=>import('./features/grafos/grafo-individual-leucograma/grafo-individual-leucograma').then(m=>m.GrafoIndividualLeucograma)
+            },
+            {
+                path:'grafoPlaquetaria',
+                loadComponent:()=>import('./features/grafos/grafo-individual-plaquetaria/grafo-individual-plaquetaria').then(m=>m.GrafoIndividualPlaquetaria)
             }
         ]
     }
