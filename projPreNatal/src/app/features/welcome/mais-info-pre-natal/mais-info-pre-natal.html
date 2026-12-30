@@ -1,0 +1,32 @@
+<div class="trimestres-container">
+  <!-- Banner superior informativo -->
+  <div class="banner-info">
+    <p class="banner-texto">
+      O hemograma analisa quantitativa e qualitativa (morfológica) as três populações
+      celulares do sangue: Leucócitos, eritrócitos e plaquetas.
+    </p>
+  </div>
+
+  <!-- Três colunas de trimestres (sem as imagens, apenas o espaço reservado) -->
+  <section class="trimestres-grid">
+    @for (item of trimestres(); track item.titulo) {
+      <div class="trimestre-item">
+        <span class="trimestre-titulo">{{ item.titulo }}</span>
+
+        <!-- Substitua este bloco pela sua tag <img> quando tiver as imagens -->
+        <div class="imagem-placeholder">
+          @if (item.imagem) {
+            <img [src]="item.imagem" [alt]="item.titulo" class="trimestre-img" loading="lazy" />
+          }
+        </div>
+
+        <span class="trimestre-periodo">{{ item.periodo }}</span>
+      </div>
+    }
+  </section>
+
+  <div class="acoes-container">
+    <app-button-pre-natal [dadosButton]="{ nomeButton: 'Voltar', rotaButton: '/infoStudent' }" />
+    <app-button-pre-natal [dadosButton]="{ nomeButton: 'Começar', rotaButton: '/home' }" />
+  </div>
+</div>

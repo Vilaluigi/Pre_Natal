@@ -4,7 +4,7 @@
 
 .dialog-container {
   padding: 24px 28px;
-  font-family: 'Roboto', sans-serif;
+  /* font-family: 'Roboto', sans-serif; */
   color: #333333;
   max-width: 650px;
   box-sizing: border-box;

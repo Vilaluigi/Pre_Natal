@@ -14,7 +14,7 @@
   height: 100%;
   padding: 32px 40px;
   box-sizing: border-box;
-  font-family: 'Roboto', sans-serif;
+  /* font-family: 'Roboto', sans-serif; */
   color: #333333;
 }
 
@@ -142,7 +142,7 @@
   border: none;
   border-top: 1.5px solid #1a202c;
   cursor: pointer;
-  font-family: inherit;
+  /* font-family: inherit; */
   font-size: 0.95rem;
   font-weight: 700;
   color: #00a800;

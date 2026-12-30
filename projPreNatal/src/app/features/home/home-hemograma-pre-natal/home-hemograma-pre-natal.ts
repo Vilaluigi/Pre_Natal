@@ -16,6 +16,6 @@ export class HomeHemogramaPreNatal implements OnInit {
   //HemogramaPacientes = HemogramaPacientes
   HemogramaPacientes = signal(HemogramaPacientes)
   ngOnInit(): void {
-    this.HemogramaPacientes.set(HemogramaPacientes)
+    //this.HemogramaPacientes.set(HemogramaPacientes)
   }
 }

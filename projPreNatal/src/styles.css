@@ -2,9 +2,11 @@ body{
 margin: 0;
 }
 h1{
-    font-family: Poppins;
+    font-family: 'Quicksand',Poppins;
 }
-
+* {
+  font-family: 'Quicksand', sans-serif;
+}
 .custom-select {
   width: 100%;
   max-width: 200px;
