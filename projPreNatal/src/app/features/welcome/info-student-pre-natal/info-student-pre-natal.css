@@ -1,93 +1,80 @@
-/* Reseta margens globais da página e força ocupar a tela inteira */
 :host {
-  display: block;
-  width: 100vw;
-  height: 100vh;
-  margin: 0;
-  padding: 0;
-  overflow: hidden; /* Evita barras de rolagem desnecessárias */
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  box-sizing: border-box;
 }
 
-/* O contêiner principal agora preenche 100% da janela sem limites */
-.cartao-mensagem {
-  position: relative;
-  width: 100vw;
-  height: 100vh;
-  background-color: #2299B9; /* Cor azul turquesa idêntica ao seu protótipo */
+.introducao-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100%;
+  padding: 32px 40px;
+  background-color: #2299B9;
+  font-family: 'Roboto', sans-serif;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.introducao-titulo {
   color: #ffffff;
-  padding: 3rem 5rem;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 28px 0;
+}
+
+.introducao-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 40px 48px;
+  width: 100%;
+  max-width: 960px;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  gap: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
 }
 
-/* Botão Voltar no canto superior esquerdo */
-.btn-voltar {
-  background: none;
-  border: none;
-  color: #ffffff;
-  font-size: 1.2rem;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0;
-  align-self: flex-start;
-  transition: opacity 0.2s ease;
-}
-
-.btn-voltar:hover {
-  opacity: 0.75;
-}
-
-/* Título centralizado */
-.titulo {
-  font-size: 2.5rem;
-  font-weight: 700;
-  text-align: center;
-  margin: 0;
-}
-
-/* Blocos de texto centralizados e com boa legibilidade */
-.conteudo-texto {
-  display: flex;
-  flex-direction: column;
-  gap: 1.8rem;
-  font-size: 1.35rem;
+.introducao-texto {
+  color: #1a202c;
+  font-size: 1.25rem;
+  font-weight: 400;
   line-height: 1.6;
-  text-align: justify;
-  max-width: 1000px; /* Garante uma largura confortável para leitura em telas grandes */
-  margin: 0 auto;
-}
-
-.conteudo-texto p {
   margin: 0;
+  text-align: left;
 }
-
-/* Área inferior com os dois botões */
-.acoes-rodape {
+.acoes-container {
   display: flex;
   justify-content: center;
-  gap: 20rem;
-  margin-top: 2rem;
-  margin-bottom: 1rem;
+  align-items: center;
+  gap: 120px; /* espaçamento amplo entre os dois botões */
+  width: 100%;
+  margin-top: 32px;
 }
 
-/* Estilo dos botões inferiores */
 .btn-acao {
-  background-color: #d1d5db; /* Cinza claro */
-  color: #374151; /* Texto cinza escuro */
+  background-color: #d1d5db;
+  color: #374151;
   border: none;
   border-radius: 8px;
-  padding: 0.85rem 4rem;
-  font-size: 1.2rem;
+  padding: 12px 44px;
+  min-width: 210px;
+  font-size: 1rem;
   font-weight: 500;
+  font-family: inherit;
   cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.1s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
 .btn-acao:hover {
   background-color: #e5e7eb;
-  transform: translateY(-2px);
+  transform: translateY(-1px);
 }

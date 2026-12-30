@@ -1,0 +1,51 @@
+<div class="condutas-container">
+  <!-- Cabeçalho Principal (mesmo padrão das outras telas) -->
+  <header class="header-info">
+    <div class="titulo-com-voltar">
+      <!-- <button class="btn-voltar" type="button" aria-label="Voltar" [routerLink]="'/grafoEritrograma'">
+        <span class="icone-voltar">&lt;</span>
+      </button> -->
+      <h1 class="titulo-pagina">
+        Condutas - Eritrograma
+      </h1>
+    </div>
+  </header>
+
+  <!-- Faixa/Pílula do Subtítulo -->
+<!-- Faixa/Pílulas dos Subtítulos (dinâmico) -->
+  <div class="subtitulo-wrapper">
+    @for (titulo of subtitulos(); track $index) {
+      <div class="subtitulo-pill">
+        {{ titulo }}
+      </div>
+    }
+  </div>
+
+  <!-- Grade de Cards (4 em cima, 2 centralizados embaixo) -->
+  <section class="cards-grid">
+    @for (card of condutas(); track card.id) {
+      <div
+        class="conduta-card"
+        [class.selecionado]="card.selecionado"
+        (click)="toggleSelecao(card.id)"
+      >
+        <div class="card-corpo">
+          <p class="card-texto">{{ card.descricao }}</p>
+        </div>
+        <button type="button" class="card-footer">
+          <span class="footer-label">
+            {{ card.selecionado ? 'Selecionado' : 'Selecionar' }}
+          </span>
+          <span class="check-icone" [class.ativo]="card.selecionado">✓</span>
+        </button>
+      </div>
+    }
+  </section>
+
+  <!-- Botão Próximo no canto inferior direito -->
+  <!-- <div class="acao-container">
+    <button class="btn-proximo" type="button" (click)="avancar()">
+      Próximo
+    </button>
+  </div> -->
+</div>

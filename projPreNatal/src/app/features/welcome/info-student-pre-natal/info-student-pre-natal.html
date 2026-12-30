@@ -1,34 +1,27 @@
-<div class="tela-container">
-  <div class="cartao-mensagem">
-    
-    <!-- Botão Voltar -->
-    <button class="btn-voltar" routerLink="/">
-       Voltar
-    </button>
+<div class="introducao-container">
+  <h1 class="introducao-titulo">Caro estudante de enfermagem</h1>
 
-    <!-- Título Principal -->
-    <h1 class="titulo">Caro Estudante de Enfermagem</h1>
+  <section class="introducao-card">
+    <p class="introducao-texto">
+      Este protótipo tem o intuito de favorecer a interpretação e reflexão do exame
+      hemograma, realizado para acompanhar a gestação.
+    </p>
 
-    <!-- Corpo do Texto -->
-    <div class="conteudo-texto">
-      <p>
-        Este protótipo tem o intuito de favorecer a interpretação e reflexão do exame hemograma, realizado para acompanhar a gestação.
-      </p>
+    <p class="introducao-texto">
+      O Hemograma possibilita o acompanhamento de todo o ciclo gestatório-puerperal.
+      Sendo a rede hematológica uma das que mais apresenta adaptações para o
+      desenvolvimento do feto.
+    </p>
 
-      <p>
-        O Hemograma possibilita o acompanhamento de todo o ciclo gestatório-puerperal. Sendo a rede hematológica uma das que mais apresenta adaptações para o desenvolvimento do feto.
-      </p>
+    <p class="introducao-texto">
+      Dessa forma, sinta-se à vontade para explorar esse esboço e/ou seguir as
+      instruções oferecidas para incrementar sua experiência. Peço gentilmente que ao
+      final colabore com a sua avaliação em dois instrumentos a serem disponibilizados.
+    </p>
+  </section>
 
-      <p>
-        Dessa forma, sinta-se á vontade para explorar esse esboço e/ou seguir as intruções oferecidas para incrementar sua experiência. Peço gentilmente que ao final colabore com a sua avaliação em dois intrumentos a serem disponibilizados.
-      </p>
-    </div>
-
-    <!-- Botões de Ação no Rodapé -->
-    <div class="acoes-rodape">
-      <button class="btn-acao" (click)="iniciarSessao()" routerLink="/home" >Começar</button>
-      <button class="btn-acao" routerLink="/maisInfo" >Mais Info</button>
-    </div>
-
-  </div>
+  <div class="acoes-container">
+  <app-button-pre-natal [dadosButton]="{ nomeButton: 'Voltar', rotaButton: '/welcome' }" />
+  <app-button-pre-natal [dadosButton]="{ nomeButton: 'Continuar', rotaButton: '/home' }" />
+</div>
 </div>

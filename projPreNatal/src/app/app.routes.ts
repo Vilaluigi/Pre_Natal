@@ -56,6 +56,10 @@ export const routes: Routes = [
             {
                 path:'grafoPlaquetaria',
                 loadComponent:()=>import('./features/grafos/grafo-individual-plaquetaria/grafo-individual-plaquetaria').then(m=>m.GrafoIndividualPlaquetaria)
+            },
+            {
+                path:'condutasEritrograma',
+                loadComponent:()=> import('./features/condutas/condutas-eritrograma/condutas-eritrograma').then(m=>m.CondutasEritrograma)
             }
         ]
     }
