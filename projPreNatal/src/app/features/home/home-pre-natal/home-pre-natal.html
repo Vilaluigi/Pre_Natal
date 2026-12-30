@@ -12,7 +12,7 @@
             @for (item of dadosPacientes(); track $index) {
             <div class="card-paciente">
                 <div class="avatar-box">
-                    <img src="assets/Paciente01.jpg" [alt]="item.nomePaciente.split(' ')[1]" class="avatar-paciente">
+                    <img [src]="`assets/paciente${item.idPaciente}.jpg`" [alt]="item.nomePaciente.split(' ')[1]" class="avatar-paciente" loading="lazy">
                 </div>
                 <mat-form-field class="custom-select">
                     <mat-label>{{item.nomePaciente}}</mat-label>
