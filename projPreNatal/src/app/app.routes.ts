@@ -16,7 +16,10 @@ export const routes: Routes = [
         path:'infoStudent',
         loadComponent:()=> import("./features/welcome/info-student-pre-natal/info-student-pre-natal").then(m =>m.InfoStudentPreNatal)
     },
-
+    {
+        path:'MaisInfoPreNatal',
+        loadComponent:()=> import('./features/welcome/mais-info-pre-natal/mais-info-pre-natal').then(m=>m.MaisInfoPreNatal)
+    },
     {
         path:'',
         loadComponent:()=>import("./shared/components/main-layout-pre-natal/main-layout-pre-natal").then(m=>m.MainLayoutPreNatal),
@@ -60,7 +63,7 @@ export const routes: Routes = [
             {
                 path:'condutasEritrograma',
                 loadComponent:()=> import('./features/condutas/condutas-eritrograma/condutas-eritrograma').then(m=>m.CondutasEritrograma)
-            }
+            },
         ]
     }
 ];
